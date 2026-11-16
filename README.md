@@ -2,11 +2,11 @@
 
 Web edition in four languages (English, Português, Español, 中文), with the PDF editions in `downloads/`.
 
-Address: https://lampspuc.github.io/brazil-electricity-market-history/
+Address: https://alexandrestreet.github.io/brazil-electricity-market-history/
 
 I thank the editors of O Globo, Valor Econômico, CanalEnergia, MegaWhat, CNN Brasil, and Brazil Journal, who first published most of these articles.
 
-This folder is the complete site: static HTML, CSS and JavaScript, fonts and PDFs, with no build step and no server code. Every internal link and asset path is relative, so the pages work at the address above (a sub-path of `lampspuc.github.io`), under any other path, and when opened from the disk. Only the canonical links, the share-image addresses, `sitemap.xml` and `robots.txt` carry the full address.
+This folder is the complete site: static HTML, CSS and JavaScript, fonts and PDFs, with no build step and no server code. Every internal link and asset path is relative, so the pages work at the address above (a sub-path of `alexandrestreet.github.io`), under any other path, and when opened from the disk. Only the canonical links, the share-image addresses, `sitemap.xml` and `robots.txt` carry the full address.
 
 ## Folder
 
@@ -22,16 +22,16 @@ sitemap.xml robots.txt  for search engines
 
 ## Publishing on GitHub Pages
 
-The repository starts private, so the files can be reviewed on GitHub before anyone else can see them. GitHub Pages is switched on when the repository is made public; on an organization's free plan, Pages is available only for public repositories.
+The repository starts private, so the files can be reviewed on GitHub before anyone else can see them. GitHub Pages is switched on when the repository is made public; on GitHub's free plan, Pages is available only for public repositories.
 
 ### 1. Create the private repository
 
-On GitHub, in the LAMPSPUC organization: **New repository** → name `brazil-electricity-market-history` → **Private** → no README, no .gitignore, no licence → **Create repository**.
+On GitHub, under the `alexandrestreet` account: **New repository** → name `brazil-electricity-market-history` → **Private** → no README, no .gitignore, no licence → **Create repository**.
 
 With the GitHub command line instead:
 
 ```
-gh repo create LAMPSPUC/brazil-electricity-market-history --private
+gh repo create alexandrestreet/brazil-electricity-market-history --private
 ```
 
 ### 2. Push the site
@@ -42,7 +42,7 @@ Copy this folder to a working folder outside any synced drive (a Git history ins
 git init -b main
 git add -A
 git commit -m "Web edition"
-git remote add origin https://github.com/LAMPSPUC/brazil-electricity-market-history.git
+git remote add origin https://github.com/alexandrestreet/brazil-electricity-market-history.git
 git push -u origin main
 ```
 
@@ -52,13 +52,13 @@ On GitHub, check that `.nojekyll`, `index.html`, `assets/` and `downloads/` sit 
 
 1. **Settings → General → Danger Zone → Change repository visibility → Public.**
 2. **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, folder `/ (root)` → Save.**
-3. After a minute or two the site is live at https://lampspuc.github.io/brazil-electricity-market-history/. **Settings → Pages** shows the address; the **Actions** tab shows each deployment.
+3. After a minute or two the site is live at https://alexandrestreet.github.io/brazil-electricity-market-history/. **Settings → Pages** shows the address; the **Actions** tab shows each deployment.
 
 ### 4. Check the published site
 
 - Open the landing page, the four editions and one PDF.
 - Paste the address into a new message or a link-preview tool to see the title, description and share image.
-- Optional: add the site to Google Search Console and submit `https://lampspuc.github.io/brazil-electricity-market-history/sitemap.xml`. Crawlers read `robots.txt` only at the root of a host, so under a sub-path the sitemap is best submitted there directly.
+- Optional: add the site to Google Search Console and submit `https://alexandrestreet.github.io/brazil-electricity-market-history/sitemap.xml`. Crawlers read `robots.txt` only at the root of a host, so under a sub-path the sitemap is best submitted there directly.
 
 ### Updating
 
@@ -66,11 +66,11 @@ Replace the files of the working copy with the new version, then `git add -A`, `
 
 ### Changing the address
 
-If the repository or organization is renamed, or a custom domain is used (**Settings → Pages → Custom domain**, with a `CNAME` record at the domain's DNS pointing to `lampspuc.github.io`), the full address in the canonical links, the share-image addresses, `sitemap.xml` and `robots.txt` must be updated to match.
+If the repository is renamed or moved to another account, or a custom domain is used (**Settings → Pages → Custom domain**, with a `CNAME` record at the domain's DNS pointing to `alexandrestreet.github.io`), the full address in the canonical links, the share-image addresses, `sitemap.xml` and `robots.txt` must be updated to match.
 
 ## Licence
 
-© 2026 Alexandre Street de Aguiar. All rights reserved. This book is free. It may be read online and downloaded in PDF for personal use. Commercial reproduction, in whole or in part and by any means, is prohibited; any other reproduction requires the author's written permission. Brief quotations with full citation are welcome. Last updated 15 November 2026. The full notice, in the four languages, is in `LICENSE.md`. The fonts in `assets/fonts/` keep their own licence (below).
+© 2026 Alexandre Street de Aguiar. All rights reserved. This book is free. It may be read online and downloaded in PDF for personal use. Commercial reproduction, in whole or in part and by any means, is prohibited; any other reproduction requires the author's written permission. Brief quotations with full citation are welcome. Last updated 16 November 2026. The full notice, in the four languages, is in `LICENSE.md`. The fonts in `assets/fonts/` keep their own licence (below).
 
 ## Fonts
 

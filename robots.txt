@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lampspuc.github.io/brazil-electricity-market-history/sitemap.xml
+Sitemap: https://alexandrestreet.github.io/brazil-electricity-market-history/sitemap.xml
