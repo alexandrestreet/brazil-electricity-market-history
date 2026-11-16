@@ -4,6 +4,8 @@ Web edition in four languages (English, Português, Español, 中文), with the 
 
 Address: https://lampspuc.github.io/brazil-electricity-market-history/
 
+I thank the editors of O Globo, Valor Econômico, CanalEnergia, MegaWhat, CNN Brasil, and Brazil Journal, who first published most of these articles.
+
 This folder is the complete site: static HTML, CSS and JavaScript, fonts and PDFs, with no build step and no server code. Every internal link and asset path is relative, so the pages work at the address above (a sub-path of `lampspuc.github.io`), under any other path, and when opened from the disk. Only the canonical links, the share-image addresses, `sitemap.xml` and `robots.txt` carry the full address.
 
 ## Folder
@@ -68,7 +70,7 @@ If the repository or organization is renamed, or a custom domain is used (**Sett
 
 ## Licence
 
-© 2026 Alexandre Street de Aguiar. All rights reserved. This book is free. It may be read online and downloaded in PDF for personal use. Commercial reproduction, in whole or in part and by any means, is prohibited; any other reproduction requires the author's written permission. Brief quotations with full citation are welcome. Last updated 13 November 2026. The full notice, in the four languages, is in `LICENSE.md`. The fonts in `assets/fonts/` keep their own licence (below).
+© 2026 Alexandre Street de Aguiar. All rights reserved. This book is free. It may be read online and downloaded in PDF for personal use. Commercial reproduction, in whole or in part and by any means, is prohibited; any other reproduction requires the author's written permission. Brief quotations with full citation are welcome. Last updated 15 November 2026. The full notice, in the four languages, is in `LICENSE.md`. The fonts in `assets/fonts/` keep their own licence (below).
 
 ## Fonts
 
