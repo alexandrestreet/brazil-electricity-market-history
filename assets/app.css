@@ -360,9 +360,9 @@ html[lang="zh-Hans"] .intro-conclusions p { font-style: normal; }
 .tag { display: inline-block; font-family: var(--ui); font-size: .76rem; font-weight: 500; text-decoration: none; color: var(--ink-3); padding: .12rem .55rem; border: 1px solid var(--rule); border-radius: 999px; }
 .tag:hover { color: var(--accent-ink); border-color: var(--accent-line); }
 .abstract { margin: 1.6em 0 1.8em; padding: 1.15em 0 .35em; border-top: 1px solid var(--rule-2); border-bottom: 1px solid var(--rule-2); }
-.thanks { margin: 2.2em 0 .6em; padding: 1.05em 1.25em .3em; background: var(--paper-2); border-left: 2px solid var(--accent); border-radius: 0 6px 6px 0; }
-.thanks > .label { color: var(--accent-ink); margin-bottom: .6rem; }
-.thanks p { text-wrap: pretty; }
+.ack { margin: 2.2em 0 .6em; padding: 1.05em 1.25em .3em; background: var(--paper-2); border-left: 2px solid var(--accent); border-radius: 0 6px 6px 0; }
+.ack > .label { color: var(--accent-ink); margin-bottom: .6rem; }
+.ack p { text-wrap: pretty; }
 .abstract > h4 { color: var(--accent-ink); margin-bottom: .6rem; }
 .abstract p { font-size: .94em; line-height: calc(var(--leading) - .03); color: var(--ink-2); }
 .expand-row { display: none; margin: 0 0 1em; }
