@@ -70,7 +70,7 @@ If the repository is renamed or moved to another account, or a custom domain is 
 
 ## Licence
 
-© 2026 Alexandre Street de Aguiar. All rights reserved. This book is free. It may be read online and downloaded in PDF for personal use. Commercial reproduction, in whole or in part and by any means, is prohibited; any other reproduction requires the author's written permission. Brief quotations with full citation are welcome. Last updated 27 November 2026. The full notice, in the four languages, is in `LICENSE.md`. The fonts in `assets/fonts/` keep their own licence (below).
+© 2026 Alexandre Street de Aguiar. All rights reserved. This book is free. It may be read online and downloaded in PDF for personal use. Commercial reproduction, in whole or in part and by any means, is prohibited; any other reproduction requires the author's written permission. Brief quotations with full citation are welcome. Last updated 29 November 2026. The full notice, in the four languages, is in `LICENSE.md`. The fonts in `assets/fonts/` keep their own licence (below).
 
 ## Fonts
 
